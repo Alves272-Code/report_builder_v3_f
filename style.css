@@ -1,0 +1,28 @@
+/* style.css - Studio layout transitions and reactive layer customization */
+.step-content {
+    display: none;
+    animation: layoutFadeIn 0.25s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+.step-content.active {
+    display: block;
+}
+
+@keyframes layoutFadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Custom interactive board classes */
+.widget-col {
+    transition: all 0.2s ease;
+}
+.ui-sortable-placeholder {
+    border: 2px dashed #cbd5e1 !important;
+    background: #f8fafc !important;
+    visibility: visible !important;
+    border-radius: 1rem;
+    min-height: 120px;
+}
+.table-badge-active {
+    @apply inline-flex items-center gap-1.5 bg-emerald-50 text-emerald-700 text-[11px] font-semibold px-2.5 py-1 rounded-lg border border-emerald-200 shadow-sm animate-none;
+}
